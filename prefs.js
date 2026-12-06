@@ -1,0 +1,1 @@
+(()=>{try{const d=document.documentElement;const p=JSON.parse(localStorage.getItem("asa-prefs")||"{}");const theme=p.theme||"system";d.dataset.theme=theme==="system"?(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"):theme;d.dataset.font=p.font||"normal";d.dataset.contrast=p.contrast?"high":"normal";d.dataset.motion=p.motion?"reduce":"normal"}catch(e){}})();
