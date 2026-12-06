@@ -47,1162 +47,51 @@
     "alternateName": ["Nataniel Wilson"]
   },
   "email": "mailto:natanielwilsonwork@gmail.com",
-  "sameAs": [
-    "COLE_AQUI_SEU_LINK_DO_INSTAGRAM",
-    "COLE_AQUI_SEU_LINK_DO_LINKEDIN"
-  ]
+  "areaServed": "Porto Velho, Rondônia, Brasil"
 }
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  
-  <style>
-    :root {
-      --azul-1: #0a3d62;
-      --azul-2: #0f4c81;
-      --azul-3: #143f6b;
-      --dourado-1: #d6a419;
-      --dourado-2: #f2c94c;
-      --branco: #ffffff;
-      --gelo: #f7f9fc;
-      --texto: #32475b;
-      --texto-escuro: #0f172a;
-      --borda: rgba(10, 61, 98, 0.10);
-      --sombra-1: 0 2px 10px rgba(15, 23, 42, 0.06);
-      --sombra-2: 0 8px 26px rgba(15, 23, 42, 0.10);
-      --raio: 24px;
-      --raio-pequeno: 18px;
-      --pill: 999px;
-      --largura: 1240px;
-      --transicao: .28s ease;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 15px;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Inter", sans-serif;
-      font-size: 1rem;
-      line-height: 1.55;
-      color: var(--texto);
-      background:
-        radial-gradient(circle at top left, rgba(214,164,25,0.10), transparent 22%),
-        radial-gradient(circle at top right, rgba(15,76,129,0.08), transparent 28%),
-        linear-gradient(180deg, #ffffff 0%, #f7f9fc 100%);
-      overflow-x: hidden;
-    }
-
-    img, video {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font-family: inherit;
-    }
-
-    .conteudo {
-      width: min(calc(100% - 32px), var(--largura));
-      margin: 0 auto;
-    }
-
-    .cabecalho {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(11, 20, 34, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .barra-cabecalho {
-      min-height: 56px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .marca {
-      display: flex;
-      align-items: center;
-      gap: .6rem;
-      color: white;
-      font-weight: 800;
-      letter-spacing: .02em;
-    }
-
-    .marca__simbolo {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--dourado-1), var(--azul-2));
-      color: white;
-      font-weight: 900;
-      box-shadow: 0 10px 26px rgba(214,164,25,0.24);
-      font-size: .72rem;
-    }
-
-    .marca__nome {
-      display: flex;
-      flex-direction: column;
-      line-height: 1;
-    }
-
-    .marca__nome strong {
-      font-size: .9rem;
-    }
-
-    .marca__nome span {
-      font-size: .66rem;
-      color: rgba(255,255,255,0.68);
-      margin-top: .2rem;
-    }
-
-    .menu-navegacao {
-      display: flex;
-      align-items: center;
-      gap: .35rem;
-    }
-
-    .link-menu {
-      color: rgba(255,255,255,0.88);
-      font-weight: 600;
-      font-size: .88rem;
-      padding: .4rem .6rem;
-      border-radius: var(--pill);
-      transition: var(--transicao);
-      cursor: pointer;
-    }
-
-    .link-menu:hover {
-      background: rgba(255,255,255,0.08);
-      color: white;
-    }
-
-    .botao-topo {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: .48rem 1rem;
-      border-radius: var(--pill);
-      background: transparent;
-      border: 1px solid var(--dourado-1);
-      color: var(--dourado-2);
-      font-weight: 800;
-      transition: var(--transicao);
-      font-size: .82rem;
-    }
-
-    .botao-topo:hover {
-      background: var(--dourado-1);
-      color: #111827;
-    }
-
-    .botao-menu {
-      display: none;
-      background: rgba(255,255,255,0.08);
-      color: white;
-      border: 0;
-      border-radius: 50%;
-      width: 38px;
-      height: 38px;
-      padding: 0;
-      font-size: .95rem;
-      cursor: pointer;
-    }
-
-    .hero {
-      position: relative;
-      min-height: 62vh;
-      overflow: hidden;
-      background:
-        linear-gradient(90deg, rgba(5,13,24,0.86) 0%, rgba(5,13,24,0.35) 38%, rgba(5,13,24,0.18) 100%),
-        url("./Imagens/ASA CÍVICA.png") center center / cover no-repeat;
-      border-bottom: 3px solid #111827;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(255,255,255,0.00) 65%, rgba(255,255,255,0.04) 100%);
-      pointer-events: none;
-    }
-
-    .hero__conteudo {
-      position: relative;
-      z-index: 2;
-      min-height: 62vh;
-      display: flex;
-      align-items: center;
-      padding: 2.6rem 0 6.5rem;
-    }
-
-    .hero__grid {
-      display: grid;
-      grid-template-columns: 1.08fr .92fr;
-      gap: 2.4rem;
-      align-items: center;
-      width: 100%;
-    }
-
-    .hero__texto {
-      max-width: 760px;
-      color: white;
-    }
-
-    .hero__selo {
-      display: inline-flex;
-      align-items: center;
-      gap: .6rem;
-      padding: 0 0 0 .8rem;
-      border-left: 2px solid var(--dourado-1);
-      font-size: .74rem;
-      font-weight: 700;
-      letter-spacing: .13em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.78);
-      margin-bottom: 1.1rem;
-    }
-
-    .hero__titulo {
-      font-family: "Bebas Neue", sans-serif;
-      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
-      line-height: .9;
-      letter-spacing: .02em;
-      margin: 0 0 1rem;
-      color: white;
-      text-shadow: 0 4px 18px rgba(0,0,0,0.22);
-    }
-
-    .hero__titulo .destaque {
-      color: var(--dourado-2);
-    }
-
-    .hero__descricao {
-      max-width: 56ch;
-      font-size: .98rem;
-      line-height: 1.58;
-      color: rgba(255,255,255,0.92);
-      margin: 0 0 1.8rem;
-    }
-
-    .hero__acoes {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .botao-principal {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: .78rem 1.2rem;
-      border-radius: 0;
-      background: var(--dourado-1);
-      color: #111827;
-      font-weight: 900;
-      box-shadow: none;
-      transition: var(--transicao);
-    }
-
-    .botao-principal:hover {
-      transform: translateY(-2px);
-      background: var(--dourado-2);
-    }
-
-    .botao-secundario {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: .78rem 1.2rem;
-      border-radius: 0;
-      background: rgba(255,255,255,0.10);
-      border: 1px solid rgba(255,255,255,0.18);
-      color: white;
-      font-weight: 800;
-      backdrop-filter: blur(10px);
-      transition: var(--transicao);
-    }
-
-    .botao-secundario:hover {
-      background: rgba(255,255,255,0.18);
-    }
-
-    .hero__midia {
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      position: relative;
-    }
-
-    .video-card {
-      position: relative;
-      width: min(100%, 450px);
-      padding: 14px;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.18);
-      backdrop-filter: blur(14px);
-      box-shadow: 0 24px 70px rgba(0,0,0,0.28);
-      border-radius: 28px;
-      overflow: hidden;
-    }
-
-    .video-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 28px;
-      padding: 2px;
-      background: linear-gradient(135deg, rgba(242,201,76,0.90), rgba(15,76,129,0.90));
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .video-card::after {
-      content: "";
-      position: absolute;
-      inset: 2px;
-      border-radius: 26px;
-      background: rgba(8, 16, 28, 0.82);
-      z-index: 0;
-    }
-
-    .video-card__tag,
-    .video-card__video {
-      position: relative;
-      z-index: 1;
-    }
-
-    .video-card__tag {
-      position: absolute;
-      top: 18px;
-      left: 18px;
-      z-index: 2;
-      padding: .45rem .8rem;
-      border-radius: 999px;
-      background: rgba(11,20,34,0.78);
-      color: #fff;
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .08em;
-      border: 1px solid rgba(255,255,255,0.12);
-    }
-
-    .video-card__video {
-      width: 100%;
-      height: auto;
-      border-radius: 20px;
-      background: #000;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.06);
-      object-fit: cover;
-    }
-
-    .destaque-flutuante {
-      position: relative;
-      margin-top: -56px;
-      z-index: 5;
-    }
-
-    .destaque-flutuante__caixa {
-      width: min(100%, 760px);
-      background: #111111;
-      color: white;
-      padding: 1.25rem 1.4rem 1.3rem;
-      box-shadow: var(--sombra-2);
-      border-top: 6px solid var(--dourado-1);
-    }
-
-    .destaque-flutuante__kicker {
-      font-family: "Bebas Neue", sans-serif;
-      letter-spacing: .16em;
-      font-size: .72rem;
-      text-transform: uppercase;
-      color: var(--dourado-2);
-      margin-bottom: .6rem;
-    }
-
-    .destaque-flutuante__titulo {
-      font-size: clamp(1.15rem, 1.5vw, 1.35rem);
-      line-height: 1.06;
-      margin: 0 0 .8rem;
-      color: white;
-      font-weight: 900;
-    }
-
-    .destaque-flutuante__texto {
-      font-size: .95rem;
-      line-height: 1.75;
-      color: rgba(255,255,255,0.88);
-      margin: 0;
-      max-width: 58ch;
-    }
-
-    .atalhos {
-      padding: 2.2rem 0 1rem;
-    }
-
-    .atalhos__grade {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
-    }
-
-    .atalho {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      padding: 1.35rem;
-      transition: var(--transicao);
-    }
-
-    .atalho:hover {
-      transform: translateY(-5px);
-    }
-
-    .atalho__icone {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, rgba(214,164,25,0.14), rgba(15,76,129,0.12));
-      color: var(--azul-2);
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .04em;
-      margin-bottom: .75rem;
-    }
-
-    .atalho__dominio {
-      display: block;
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--dourado-1);
-      margin-bottom: .3rem;
-    }
-
-    .atalho h3 {
-      margin: 0 0 .4rem;
-      color: var(--texto-escuro);
-      font-size: 1rem;
-      font-weight: 700;
-    }
-
-    .atalho p {
-      margin: 0;
-      color: #64748b;
-      font-size: .93rem;
-      line-height: 1.55;
-    }
-
-    .secao {
-      padding: 3.4rem 0;
-    }
-
-    .titulo-secao {
-      font-family: "Bebas Neue", sans-serif;
-      font-size: clamp(1.35rem, 1.9vw, 1.7rem);
-      letter-spacing: .03em;
-      color: var(--texto-escuro);
-      margin: 0 0 .9rem;
-      line-height: 1;
-      padding-bottom: .5rem;
-      border-bottom: 2px solid var(--dourado-1);
-      display: inline-block;
-    }
-
-    .subtitulo-secao {
-      color: #64748b;
-      font-size: .95rem;
-      line-height: 1.6;
-      max-width: 62ch;
-      margin: 0 0 1.6rem;
-    }
-
-    .sobre {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 1.4rem;
-    }
-
-    .bloco {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      padding: 1.8rem;
-    }
-
-    .lista-valores {
-      list-style: none;
-      margin: 1.4rem 0 0;
-      padding: 0;
-      display: grid;
-      gap: .9rem;
-    }
-
-    .lista-valores li {
-      display: flex;
-      gap: .9rem;
-      align-items: flex-start;
-      padding: 1rem;
-      background: #fbfcfe;
-      border-left: 4px solid var(--dourado-1);
-    }
-
-    .check {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      flex: 0 0 34px;
-      display: grid;
-      place-items: center;
-      background: var(--azul-2);
-      color: white;
-      font-weight: 900;
-    }
-
-    .coluna-lateral {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .caixa-lateral {
-      background: linear-gradient(135deg, rgba(15,76,129,0.04), rgba(214,164,25,0.08));
-      border: 1px solid rgba(15,76,129,0.10);
-      padding: 1.1rem;
-      box-shadow: var(--sombra-1);
-    }
-
-    .caixa-lateral h3 {
-      margin: 0 0 .45rem;
-      color: var(--texto-escuro);
-      font-size: 1rem;
-    }
-
-    .caixa-lateral p {
-      margin: 0;
-      line-height: 1.75;
-    }
-
-    .grade-projetos {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.3rem;
-    }
-
-    .cartao {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      overflow: hidden;
-      transition: var(--transicao);
-    }
-
-    .cartao:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--sombra-2);
-    }
-
-    .cartao__imagem {
-      height: 250px;
-      background:
-        linear-gradient(135deg, rgba(214,164,25,0.08), rgba(15,76,129,0.08)),
-        #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      border-bottom: 1px solid var(--borda);
-    }
-
-    .cartao__imagem img {
-      max-height: 190px;
-      object-fit: contain;
-    }
-
-    .cartao__corpo {
-      padding: 1.15rem 1.2rem;
-    }
-
-    .cartao--destaque {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: 340px 1fr;
-      align-items: stretch;
-    }
-
-    .cartao--destaque .cartao__imagem {
-      height: auto;
-      min-height: 250px;
-      border-bottom: none;
-      border-right: 1px solid var(--borda);
-    }
-
-    .cartao--destaque .cartao__corpo {
-      padding: 1.6rem 1.8rem;
-      align-self: center;
-    }
-
-    .cartao--destaque .cartao__imagem img {
-      max-height: 280px;
-      width: 100%;
-    }
-
-    .etiqueta {
-      display: inline-block;
-      background: rgba(214,164,25,0.14);
-      color: #8b6912;
-      font-size: .8rem;
-      font-weight: 800;
-      padding: .42rem .72rem;
-      margin-bottom: .85rem;
-    }
-
-    .cartao h3 {
-      margin: 0 0 .55rem;
-      color: var(--texto-escuro);
-      font-size: 1.02rem;
-    }
-
-    .cartao p {
-      margin: 0;
-      color: #64748b;
-      font-size: .95rem;
-      line-height: 1.58;
-    }
-
-    .cartao a {
-      display: inline-block;
-      margin-top: 1rem;
-      color: var(--azul-2);
-      font-weight: 800;
-    }
-
-    .grade-servicos {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
-    }
-
-    .servico {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      padding: 1.15rem 1.2rem;
-      transition: var(--transicao);
-    }
-
-    .servico:hover {
-      transform: translateY(-5px);
-    }
-
-    .servico__icone {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--azul-2), var(--dourado-1));
-      color: white;
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .04em;
-      margin-bottom: .7rem;
-    }
-
-    .servico h3 {
-      margin: 0 0 .45rem;
-      color: var(--texto-escuro);
-      font-size: 1rem;
-    }
-
-    .servico p {
-      margin: 0;
-      color: #64748b;
-      font-size: .93rem;
-      line-height: 1.55;
-    }
-
-    .investidores {
-      background: linear-gradient(135deg, #0b1422 0%, #10233d 100%);
-      color: white;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .investidores::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at top right, rgba(214,164,25,0.18), transparent 22%),
-        radial-gradient(circle at bottom left, rgba(255,255,255,0.05), transparent 18%);
-      pointer-events: none;
-    }
-
-    .investidores__grade {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 1.4rem;
-      align-items: stretch;
-    }
-
-    .investidores .titulo-secao {
-      color: white;
-    }
-
-    .investidores .subtitulo-secao {
-      color: rgba(255,255,255,0.82);
-      max-width: 62ch;
-    }
-
-    .investidores__card {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.10);
-      box-shadow: var(--sombra-1);
-      padding: 1.3rem;
-      backdrop-filter: none;
-    }
-
-    .investidores__card h3 {
-      margin: 0 0 .7rem;
-      font-size: 1rem;
-      color: var(--dourado-2);
-    }
-
-    .investidores__card p,
-    .investidores__card li {
-      color: rgba(255,255,255,0.88);
-      line-height: 1.75;
-    }
-
-    .investidores__lista {
-      list-style: none;
-      margin: 1rem 0 0;
-      padding: 0;
-      display: grid;
-      gap: .8rem;
-    }
-
-    .investidores__lista li {
-      padding-left: 1rem;
-      border-left: 3px solid var(--dourado-1);
-    }
-
-    .contato {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 1.3rem;
-    }
-
-    .contato-card {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      padding: 1.6rem;
-    }
-
-    .email-box {
-      display: inline-flex;
-      align-items: center;
-      padding: 1rem 1.1rem;
-      background: linear-gradient(135deg, rgba(15,76,129,0.06), rgba(214,164,25,0.10));
-      border-left: 4px solid var(--dourado-1);
-      font-weight: 800;
-      color: var(--texto-escuro);
-      margin-top: .6rem;
-      word-break: break-word;
-    }
-
-    .acoes-contato {
-      display: flex;
-      gap: .9rem;
-      flex-wrap: wrap;
-      margin-top: 1.2rem;
-    }
-
-    .rodape {
-      background: #0b1422;
-      color: rgba(255,255,255,0.84);
-      margin-top: 2rem;
-      border-top: 4px solid var(--dourado-1);
-    }
-
-    .rodape__grade {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 1.3rem;
-      padding: 2.6rem 0;
-    }
-
-    .rodape h4 {
-      color: white;
-      margin: 0 0 .6rem;
-      font-size: 1rem;
-    }
-
-    .lista-simples {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      gap: .45rem;
-    }
-
-    .lista-simples a:hover {
-      color: var(--dourado-2);
-    }
-
-    .modal-rede {
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      background: rgba(3, 8, 18, 0.72);
-      backdrop-filter: blur(10px);
-    }
-
-    .modal-rede.ativo {
-      display: flex;
-    }
-
-    .modal-rede__painel {
-      position: relative;
-      width: min(940px, 100%);
-      max-height: 90vh;
-      overflow-y: auto;
-      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
-      border: 1px solid rgba(15, 76, 129, 0.12);
-      box-shadow: 0 30px 80px rgba(15, 23, 42, 0.28);
-      border-radius: 30px;
-      padding: 1.5rem;
-    }
-
-    .modal-rede__fechar {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      width: 34px;
-      height: 34px;
-      border: 0;
-      border-radius: 999px;
-      cursor: pointer;
-      background: #0f172a;
-      color: white;
-      font-size: .9rem;
-      font-weight: 900;
-      transition: var(--transicao);
-    }
-
-    .modal-rede__fechar:hover {
-      transform: scale(1.05);
-      background: var(--dourado-1);
-      color: #111827;
-    }
-
-    .modal-rede__topo {
-      padding-right: 52px;
-      margin-bottom: 1.2rem;
-    }
-
-    .modal-rede__kicker {
-      display: inline-block;
-      font-family: "Bebas Neue", sans-serif;
-      letter-spacing: .16em;
-      font-size: .7rem;
-      color: var(--dourado-1);
-      margin-bottom: .45rem;
-      text-transform: uppercase;
-    }
-
-    .modal-rede__titulo {
-      margin: 0 0 .6rem;
-      font-size: clamp(1.2rem, 1.8vw, 1.5rem);
-      line-height: .95;
-      color: var(--texto-escuro);
-      font-family: "Bebas Neue", sans-serif;
-      letter-spacing: .03em;
-    }
-
-    .modal-rede__texto {
-      margin: 0;
-      max-width: 60ch;
-      color: #64748b;
-      line-height: 1.6;
-      font-size: .93rem;
-    }
-
-    .modal-rede__grade {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .modal-rede__secao {
-      background: white;
-      border: 1px solid var(--borda);
-      box-shadow: var(--sombra-1);
-      border-radius: 22px;
-      padding: 1.15rem;
-    }
-
-    .modal-rede__secao h3 {
-      margin: 0 0 .8rem;
-      color: var(--texto-escuro);
-      font-size: 1rem;
-    }
-
-    .modal-rede__cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: .85rem;
-    }
-
-    .modal-rede__item {
-      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-      border: 1px solid rgba(15, 76, 129, 0.10);
-      border-radius: 20px;
-      padding: .9rem;
-      min-height: 0;
-    }
-
-    .modal-rede__avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      display: grid;
-      place-items: center;
-      margin-bottom: .6rem;
-      background: linear-gradient(135deg, var(--azul-2), var(--dourado-1));
-      color: white;
-      font-weight: 900;
-      font-size: .8rem;
-      box-shadow: 0 12px 24px rgba(15, 76, 129, 0.16);
-    }
-
-    .modal-rede__item strong {
-      display: block;
-      color: var(--texto-escuro);
-      font-size: .95rem;
-      margin-bottom: .2rem;
-    }
-
-    .modal-rede__cargo {
-      display: block;
-      color: var(--azul-2);
-      font-size: .8rem;
-      font-weight: 700;
-      margin-bottom: .45rem;
-    }
-
-    .modal-rede__item p {
-      margin: 0;
-      color: #64748b;
-      line-height: 1.55;
-      font-size: .88rem;
-    }
-
-    @media (max-width: 1100px) {
-      .atalhos__grade {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .sobre,
-      .contato,
-      .grade-servicos,
-      .investidores__grade,
-      .hero__grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero__midia {
-        justify-content: flex-start;
-      }
-
-      .video-card {
-        width: min(100%, 520px);
-      }
-    }
-
-    @media (max-width: 900px) {
-      .menu-navegacao {
-        position: absolute;
-        top: calc(100% + 8px);
-        right: 16px;
-        width: min(290px, calc(100vw - 32px));
-        flex-direction: column;
-        align-items: stretch;
-        background: #111827;
-        padding: .6rem;
-        box-shadow: var(--sombra-2);
-        display: none;
-      }
-
-      .botao-menu {
-        display: inline-flex;
-      }
-
-      .hero {
-        min-height: 72vh;
-        background:
-          linear-gradient(180deg, rgba(5,13,24,0.74) 0%, rgba(5,13,24,0.42) 100%),
-          url("./Imagens/ASA CÍVICA.png") center center / cover no-repeat;
-      }
-
-      .hero__conteudo {
-        min-height: 58vh;
-        padding: 2.2rem 0 5.5rem;
-      }
-
-      .hero__titulo {
-        font-size: clamp(1.7rem, 7vw, 2.2rem);
-      }
-
-      .destaque-flutuante {
-        margin-top: -50px;
-      }
-
-      .modal-rede__cards {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 700px) {
-      .atalhos__grade,
-      .grade-projetos,
-      .rodape__grade {
-        grid-template-columns: 1fr;
-      }
-
-      .cartao--destaque {
-        grid-template-columns: 1fr;
-      }
-
-      .cartao--destaque .cartao__imagem {
-        height: 250px;
-        min-height: 0;
-        border-right: none;
-        border-bottom: 1px solid var(--borda);
-      }
-
-      .cartao--destaque .cartao__corpo {
-        padding: 1.3rem;
-      }
-
-      .hero__acoes,
-      .acoes-contato {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .botao-principal,
-      .botao-secundario,
-      .botao-topo {
-        width: 100%;
-      }
-
-      .destaque-flutuante__caixa {
-        padding: 1.4rem;
-      }
-
-      .hero__conteudo {
-        padding-bottom: 6rem;
-      }
-
-      .video-card {
-        padding: 10px;
-        border-radius: 22px;
-      }
-
-      .video-card__video {
-        border-radius: 16px;
-      }
-
-      .modal-rede {
-        padding: 14px;
-      }
-
-      .modal-rede__painel {
-        padding: 1.2rem;
-        border-radius: 22px;
-      }
-
-      .modal-rede__topo {
-        padding-right: 54px;
-      }
-
-      .modal-rede__cards {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      * {
-        transition: none !important;
-        animation: none !important;
-        scroll-behavior: auto !important;
-      }
-    }
-  </style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./estilo.css">
 </head>
 <body>
+<a class="skip" href="#inicio">Ir para o conteúdo</a>
 
   <header class="cabecalho">
     <div class="conteudo barra-cabecalho">
       <a class="marca" href="#inicio">
-        <span class="marca__simbolo">AC</span>
+        <span class="marca__simbolo"><img src="./Imagens/ASA%20C%C3%8DVICA.png" alt="" width="46" height="46"></span>
         <span class="marca__nome">
           <strong>ASA CÍVICA</strong>
           <span>Tecnologia social</span>
         </span>
       </a>
 
-      <nav class="menu-navegacao">
+      <nav class="menu-navegacao" id="menu-principal" aria-label="Navegação principal">
         <a class="link-menu" href="#sobre">Sobre</a>
         <a class="link-menu" href="#projetos">Projetos</a>
         <a class="link-menu" href="#servicos">Soluções</a>
         <a class="link-menu" href="./noticias.html">Notícias</a>
         <a class="link-menu" href="#investidores">Expansão</a>
-        <a class="link-menu" href="#" id="abrir-modal-rede">Rede</a>
-        <a class="botao-topo" href="#contato">FALAR AGORA</a>
+        <a class="link-menu" href="#rede" id="abrir-modal-rede" data-open-team>Rede</a>
+        <a class="botao-topo" href="#contato">Vamos conversar</a>
       </nav>
 
-      <button class="botao-menu" id="abrir-menu">☰</button>
+      <button class="botao-menu" id="abrir-menu" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu">Menu ☰</button>
     </div>
   </header>
 
-  <section class="hero" id="inicio">
+  <main id="conteudo-principal">
+<section class="hero" id="inicio">
     <div class="conteudo hero__conteudo">
       <div class="hero__grid">
         <div class="hero__texto">
-          <div class="hero__selo">Tecnologia pública e Agenda 2030 · Porto Velho, Rondônia</div>
+          <div class="hero__selo">Civic tech · Porto Velho, Amazônia brasileira</div>
 
           <h1 class="hero__titulo">
-            Asa Cívica
+            Tecnologia pública, <em>feita para pessoas.</em>
           </h1>
 
           <p class="hero__descricao">
@@ -1210,29 +99,34 @@
           </p>
 
           <div class="hero__acoes">
-            <a class="botao-principal" href="#projetos">VER OS SISTEMAS</a>
-            <a class="botao-secundario" href="#contato">FALAR COM A ASA CÍVICA</a>
+            <a class="botao-principal" href="#projetos">Conheça nossos projetos →</a>
+            <a class="botao-secundario" href="#contato">Fale com a equipe</a>
           </div>
+          <p class="hero__nota">Da inclusão educacional à cidadania digital.</p>
         </div>
 
         <div class="hero__midia">
-          <div class="video-card">
-            <div class="video-card__tag">Asa Cívica</div>
-            <video class="video-card__video" id="intro-video" autoplay muted loop playsinline preload="auto" webkit-playsinline>
-              <source src="./videos/intro_logo.mp4" type="video/mp4">
-              Seu navegador não suporta vídeo HTML5.
-            </video>
+          <div class="hero-art">
+            <svg class="hero-art__lines" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#86a69a" stroke-width="1" opacity=".42"><path d="M-70 340C40 220 108 440 245 300S419 103 570 167"/><path d="M-70 365C47 240 120 465 260 315S422 128 570 192"/><path d="M-70 390C54 260 132 490 275 330S425 153 570 217"/><path d="M-70 415C61 280 144 515 290 345S428 178 570 242"/><path d="M-70 440C68 300 156 540 305 360S431 203 570 267"/><path d="M-70 465C75 320 168 565 320 375S434 228 570 292"/><circle cx="250" cy="245" r="155" stroke-dasharray="3 9"/><circle cx="250" cy="245" r="204" stroke-dasharray="2 12"/></g><g fill="#e5be75"><circle cx="97" cy="150" r="4"/><circle cx="402" cy="180" r="3"/><circle cx="333" cy="390" r="4"/></g></svg>
+            <div class="hero-art__top"><span>Asa Cívica / Brasil</span><span>08° S · 63° W</span></div>
+            <div class="hero-art__center"><div class="hero-art__mark"><img src="./Imagens/ASA%20C%C3%8DVICA.png" alt="Marca da Asa Cívica" width="90" height="90"></div><div class="hero-art__word">ASA CÍVICA</div><div class="hero-art__caption">Tecnologia de interesse público</div></div>
+            <div class="hero-art__bottom"><span>Da Amazônia<br>para o Brasil</span><span>Educação · Gestão<br>Segurança digital</span></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <aside class="proof" aria-label="Marcos e trajetória"><div class="conteudo proof__grid">
+    <a href="./noticias.html"><span class="proof__n" aria-hidden="true">01</span><span><strong>Pesquisa publicada</strong><small>MapEdu+ · EDUCOMP 2025</small></span></a>
+    <a href="./noticias.html"><span class="proof__n" aria-hidden="true">02</span><span><strong>Na imprensa</strong><small>MapEdu+Dados · RuralCast</small></span></a>
+    <a href="#ambiente-kt-digital"><span class="proof__n" aria-hidden="true">03</span><span><strong>TeenTech 2026</strong><small>Participação em andamento · Brasília</small></span></a>
+  </div></aside>
   <section class="destaque-flutuante">
     <div class="conteudo">
       <div class="destaque-flutuante__caixa">
         <div class="destaque-flutuante__kicker">EDUCAÇÃO, GESTÃO PÚBLICA E CIDADANIA DIGITAL</div>
-        <h2 class="destaque-flutuante__titulo">O que a gente faz, sem rodeio</h2>
+        <h2 class="destaque-flutuante__titulo">Problemas reais.<br>Soluções próximas.</h2>
         <p class="destaque-flutuante__texto">
           O MapEdu+ mostra à família quais escolas têm rampa, profissional de apoio e prática de inclusão — coisa que hoje se descobre ligando de escola em escola. O MapEdu+Dados entrega essa mesma base organizada para quem administra a rede. O Ambiente K&amp;T Digital nasce para ajudar crianças a explorar o mundo digital com mais segurança, autonomia e acompanhamento da família.
         </p>
@@ -1248,6 +142,7 @@
           <span class="atalho__dominio">Educação inclusiva</span>
           <h3>MapEdu+</h3>
           <p>Mostra à família quais escolas têm estrutura, profissional de apoio e prática de inclusão. Hoje isso se descobre ligando de escola em escola.</p>
+          <a href="#mapedu">Conhecer o projeto →</a>
         </article>
 
         <article class="atalho">
@@ -1255,6 +150,7 @@
           <span class="atalho__dominio">Gestão da rede de ensino</span>
           <h3>MapEdu+Dados</h3>
           <p>Secretaria e prefeitura passam a saber o que existe na rede: patrimônio, salas, acessibilidade e como os recursos estão distribuídos.</p>
+          <a href="#mapedu-dados">Conhecer o projeto →</a>
         </article>
 
         <article class="atalho">
@@ -1262,6 +158,75 @@
           <span class="atalho__dominio">Infância e segurança digital</span>
           <h3>Ambiente K&amp;T Digital</h3>
           <p>Pesquisa protegida, educação digital gamificada e uma inteligência artificial pensada para a linguagem das crianças, com acompanhamento dos responsáveis.</p>
+          <a href="#ambiente-kt-digital">Conhecer o projeto →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="projetos">
+    <div class="conteudo">
+      <p class="section-kicker">01 / Nosso portfólio</p><h2 class="titulo-secao">Tecnologia que chega a quem precisa.</h2>
+      <p class="subtitulo-secao">
+        Conheça os projetos da ASA CÍVICA: soluções para inclusão, gestão educacional e uma experiência digital mais segura para a infância.
+      </p>
+
+      <div class="grade-projetos">
+        <article class="cartao" id="mapedu">
+          <div class="cartao__imagem">
+            <img loading="lazy" src="./Imagens/MAPEDU.png" alt="Projeto MapEdu+">
+          </div>
+          <div class="cartao__corpo">
+            <span class="etiqueta">Inclusão educacional</span>
+            <h3>MapEdu+</h3>
+            <p>
+              Uma mãe que precisa matricular um filho autista em Porto Velho hoje faz o seguinte: liga para uma escola, pergunta se tem profissional de apoio, ouve um talvez, liga para a próxima. O MapEdu+ existe para encurtar esse caminho.
+            </p>
+            <p style="margin-top:.9rem;">
+              A busca filtra por bairro, etapa de ensino e necessidade específica. Cada escola tem um perfil com fotos, contato direto, equipe de apoio e o que existe de acessibilidade na estrutura — para a visita começar já sabendo o que perguntar.
+            </p>
+            <a href="#contato">Quero conhecer o MapEdu+</a>
+          </div>
+        </article>
+
+        <article class="cartao" id="mapedu-dados">
+          <div class="cartao__imagem">
+            <img loading="lazy" src="./Imagens/MAPEDUDADOS.jpeg" alt="Projeto MapEdu+Dados">
+          </div>
+          <div class="cartao__corpo">
+            <span class="etiqueta">Gestão educacional e inteligência de dados</span>
+            <h3>MapEdu+Dados</h3>
+            <p>
+              É a mesma base, vista do outro lado do balcão. Secretaria de educação, diretoria de escola e prefeitura usam o MapEdu+Dados para saber o que existe na rede: patrimônio, salas, recursos de acessibilidade e como tudo isso está distribuído entre as unidades.
+            </p>
+            <p style="margin-top:.9rem;">
+              O resultado sai em relatório e em planilha, no formato que o processo administrativo aceita. A pergunta que ele responde é banal e ninguém consegue responder hoje: quantas escolas da rede têm o que dizem ter.
+            </p>
+            <a href="#contato">Falar sobre o MapEdu+Dados</a>
+          </div>
+        </article>
+
+        <article class="cartao cartao--destaque" id="ambiente-kt-digital">
+          <div class="cartao__imagem" style="background:#fff;">
+            <img src="./Imagens/ambiente-kt-digital.webp" alt="Símbolo do Ambiente K&amp;T Digital" width="320" height="320" loading="lazy">
+            <p class="project-art-note">Uma experiência digital pensada para a infância.</p>
+          </div>
+          <div class="cartao__corpo">
+            <span class="etiqueta">Infância, cidadania e segurança digital</span>
+            <h3>Ambiente K&amp;T Digital</h3>
+            <p><strong>Uma infância digital mais segura, acessível e autônoma.</strong> Uma criança curiosa não deveria precisar entender a linguagem de um adulto para fazer uma pergunta à inteligência artificial. O Ambiente K&amp;T Digital nasceu dessa necessidade e propõe uma experiência de navegação orientada para crianças de até 12 anos. A ideia é reduzir a exposição a riscos sem impedir a criança de explorar, aprender e desenvolver autonomia.</p>
+            <p style="margin-top:1rem;"><strong>01 · Pesquisa protegida.</strong> Busca de assuntos escolares e curiosidades com classificação de conteúdos por faixa etária, prioridade a fontes confiáveis e avisos explicativos sobre links suspeitos. A proteção é proposta para os ambientes em que a aplicação estiver ativa, sem prometer eliminar todos os riscos da internet.</p>
+            <p style="margin-top:.9rem;"><strong>02 · Aprender.</strong> Microlições, desafios, simulações e recompensas para ensinar segurança digital na prática: golpes, senhas, vírus, perfis falsos, desinformação, privacidade e convivência respeitosa na rede.</p>
+            <p style="margin-top:.9rem;"><strong>03 · Pandi IA.</strong> Uma assistente de inteligência artificial pensada para a infância, com linguagem ajustável, exemplos concretos, explicações por etapas, apoio visual e leitura em voz alta. A proposta prevê limites para conteúdos sensíveis e orientação para buscar um adulto de confiança em situações de risco.</p>
+            <p style="margin-top:.9rem;"><strong>Família e inclusão.</strong> O projeto prevê um perfil infantil configurado pelo responsável, preferências de acessibilidade, limites de tempo e temas, além de um painel familiar com indicadores de segurança e aprendizagem e resumos periódicos, sem transcrever indiscriminadamente as conversas da criança.</p>
+            <div style="margin-top:1.3rem;padding:1rem 1.15rem;background:var(--gelo);border-left:3px solid var(--dourado-1);">
+              <span class="etiqueta">Participação em andamento · TeenTech 2026</span>
+              <p style="margin-top:.65rem;"><strong>Hackathon TeenTech 2026 — Instituto Teckids</strong></p>
+              <p style="margin-top:.45rem;">A equipe Asa Cívica participa do hackathon na categoria Proteção Integral, com o Ambiente K&amp;T Digital. O projeto tem apresentação presencial prevista em Brasília (DF), onde Nataniel Wilson representará a equipe e apresentará a proposta de proteção e autonomia digital na infância.</p>
+              <p style="margin-top:.65rem;font-size:.88rem;">Etapa atual: desenvolvimento e apresentação da solução. As interfaces demonstrativas já foram elaboradas; integrações de segurança, autenticação avançada e relatórios familiares estão previstas para o MVP.</p>
+            </div>
+            <a href="#contato">Falar sobre o projeto</a>
+          </div>
         </article>
       </div>
     </div>
@@ -1270,7 +235,7 @@
   <section class="secao" id="sobre">
     <div class="conteudo sobre">
       <div class="bloco">
-        <h2 class="titulo-secao">sobre a asa cívica</h2>
+        <p class="section-kicker">02 / Nossa origem</p><h2 class="titulo-secao">Nascemos na Amazônia.</h2><p class="manifesto">A inovação não precisa vir de longe para transformar a vida de alguém.</p>
         <p class="subtitulo-secao">
           A ASA CÍVICA nasceu de uma aposta: a Amazônia pode produzir tecnologia pública de primeira linha, e não apenas consumir a que vem de fora. Somos uma startup de Porto Velho que desenha sistemas para a boa gestão governamental — do cadastro escolar à gestão da rede de ensino e à cidadania digital, e para onde mais a tecnologia de interesse público precisar chegar.
         </p>
@@ -1292,6 +257,8 @@
             <span><strong>Histórico administrativo confiável.</strong> Nos sistemas de gestão, correções devem preservar a rastreabilidade dos registros, respeitando as regras de proteção de dados. É o que separa histórico de versão conveniente.</span>
           </li>
         </ul>
+        <a href="#rede" class="team-link" data-open-team>Conheça quem faz a Asa Cívica →</a>
+        <details style="margin-top:20px;"><summary style="cursor:pointer;font-weight:800;color:var(--azul-2);">Assista à apresentação da nossa marca</summary><video controls playsinline preload="none" style="margin-top:12px;border-radius:12px;width:100%;background:#123449;" aria-label="Apresentação da marca Asa Cívica"><source src="./videos/intro_logo.mp4" type="video/mp4"></video></details>
       </div>
 
       <div class="coluna-lateral">
@@ -1318,76 +285,9 @@
     </div>
   </section>
 
-  <section class="secao" id="projetos">
-    <div class="conteudo">
-      <h2 class="titulo-secao">projetos</h2>
-      <p class="subtitulo-secao">
-        Conheça os projetos da ASA CÍVICA: soluções para inclusão, gestão educacional e uma experiência digital mais segura para a infância.
-      </p>
-
-      <div class="grade-projetos">
-        <article class="cartao">
-          <div class="cartao__imagem">
-            <img src="./Imagens/MAPEDU.png" alt="Projeto MapEdu+">
-          </div>
-          <div class="cartao__corpo">
-            <span class="etiqueta">Inclusão educacional</span>
-            <h3>MapEdu+</h3>
-            <p>
-              Uma mãe que precisa matricular um filho autista em Porto Velho hoje faz o seguinte: liga para uma escola, pergunta se tem profissional de apoio, ouve um talvez, liga para a próxima. O MapEdu+ existe para encurtar esse caminho.
-            </p>
-            <p style="margin-top:.9rem;">
-              A busca filtra por bairro, etapa de ensino e necessidade específica. Cada escola tem um perfil com fotos, contato direto, equipe de apoio e o que existe de acessibilidade na estrutura — para a visita começar já sabendo o que perguntar.
-            </p>
-            <a href="#contato">Quero conhecer o MapEdu+</a>
-          </div>
-        </article>
-
-        <article class="cartao">
-          <div class="cartao__imagem">
-            <img src="./Imagens/MAPEDUDADOS.jpeg" alt="Projeto MapEdu+Dados">
-          </div>
-          <div class="cartao__corpo">
-            <span class="etiqueta">Gestão educacional e inteligência de dados</span>
-            <h3>MapEdu+Dados</h3>
-            <p>
-              É a mesma base, vista do outro lado do balcão. Secretaria de educação, diretoria de escola e prefeitura usam o MapEdu+Dados para saber o que existe na rede: patrimônio, salas, recursos de acessibilidade e como tudo isso está distribuído entre as unidades.
-            </p>
-            <p style="margin-top:.9rem;">
-              O resultado sai em relatório e em planilha, no formato que o processo administrativo aceita. A pergunta que ele responde é banal e ninguém consegue responder hoje: quantas escolas da rede têm o que dizem ter.
-            </p>
-            <a href="#contato">Falar sobre o MapEdu+Dados</a>
-          </div>
-        </article>
-
-        <article class="cartao cartao--destaque" id="ambiente-kt-digital">
-          <div class="cartao__imagem" style="background:#fff;">
-            <img src="./Imagens/ambiente-kt-digital.webp" alt="Símbolo do Ambiente K&amp;T Digital" width="320" height="320" loading="lazy">
-          </div>
-          <div class="cartao__corpo">
-            <span class="etiqueta">Infância, cidadania e segurança digital</span>
-            <h3>Ambiente K&amp;T Digital</h3>
-            <p><strong>Uma infância digital mais segura, acessível e autônoma.</strong> Uma criança curiosa não deveria precisar entender a linguagem de um adulto para fazer uma pergunta à inteligência artificial. O Ambiente K&amp;T Digital nasceu dessa necessidade e propõe uma experiência de navegação orientada para crianças de até 12 anos. A ideia é reduzir a exposição a riscos sem impedir a criança de explorar, aprender e desenvolver autonomia.</p>
-            <p style="margin-top:1rem;"><strong>01 · Pesquisa protegida.</strong> Busca de assuntos escolares e curiosidades com classificação de conteúdos por faixa etária, prioridade a fontes confiáveis e avisos explicativos sobre links suspeitos. A proteção é proposta para os ambientes em que a aplicação estiver ativa, sem prometer eliminar todos os riscos da internet.</p>
-            <p style="margin-top:.9rem;"><strong>02 · Aprender.</strong> Microlições, desafios, simulações e recompensas para ensinar segurança digital na prática: golpes, senhas, vírus, perfis falsos, desinformação, privacidade e convivência respeitosa na rede.</p>
-            <p style="margin-top:.9rem;"><strong>03 · Pandi IA.</strong> Uma assistente de inteligência artificial pensada para a infância, com linguagem ajustável, exemplos concretos, explicações por etapas, apoio visual e leitura em voz alta. A proposta prevê limites para conteúdos sensíveis e orientação para buscar um adulto de confiança em situações de risco.</p>
-            <p style="margin-top:.9rem;"><strong>Família e inclusão.</strong> O projeto prevê um perfil infantil configurado pelo responsável, preferências de acessibilidade, limites de tempo e temas, além de um painel familiar com indicadores de segurança e aprendizagem e resumos periódicos, sem transcrever indiscriminadamente as conversas da criança.</p>
-            <div style="margin-top:1.3rem;padding:1rem 1.15rem;background:var(--gelo);border-left:3px solid var(--dourado-1);">
-              <span class="etiqueta">Participação em andamento · TeenTech 2026</span>
-              <p style="margin-top:.65rem;"><strong>Hackathon TeenTech 2026 — Instituto Teckids</strong></p>
-              <p style="margin-top:.45rem;">A equipe Asa Cívica participa do hackathon na categoria Proteção Integral, com o Ambiente K&amp;T Digital. O projeto tem apresentação presencial prevista em Brasília (DF), onde Nataniel Wilson representará a equipe e apresentará a proposta de proteção e autonomia digital na infância.</p>
-              <p style="margin-top:.65rem;font-size:.88rem;">Etapa atual: desenvolvimento e apresentação da solução. As interfaces demonstrativas já foram elaboradas; integrações de segurança, autenticação avançada e relatórios familiares estão previstas para o MVP.</p>
-            </div>
-            <a href="#contato">Falar sobre o projeto</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="secao" id="servicos">
     <div class="conteudo">
-      <h2 class="titulo-secao">soluções</h2>
+      <p class="section-kicker">03 / Como trabalhamos</p><h2 class="titulo-secao">Construímos junto.</h2>
       <p class="subtitulo-secao">
         Os projetos apresentados são iniciativas nossas. Isto é o que fazemos sob contrato, quando a demanda ainda não tem produto pronto.
       </p>
@@ -1417,7 +317,7 @@
   <section class="secao investidores" id="investidores">
     <div class="conteudo investidores__grade">
       <div>
-        <h2 class="titulo-secao">investidores e parceiros</h2>
+        <p class="section-kicker">04 / Parcerias e investimento</p><h2 class="titulo-secao">Vamos mais longe, juntos.</h2>
         <p class="subtitulo-secao">
           A ASA CÍVICA construiu seus sistemas antes de ter contrato, com dinheiro próprio. Quem senta com a gente vê software funcionando, não apresentação de slides — e conhece nossas soluções e protótipos em diferentes estágios de desenvolvimento.
         </p>
@@ -1434,6 +334,7 @@
           <li>Para os sistemas de gestão pública, o modelo é licença anual renovável. O sistema continua nosso, o município paga para usar, e a solução pode atender outros municípios.</li>
           <li>Rondônia tem 52 municípios, e cada área nova aproveita a base já construída. Porto Velho é o primeiro município; a educação, a primeira frente. Nenhum dos dois é o teto.</li>
         </ul>
+        <a class="botao-principal" href="#contato" style="margin-top:15px;">Converse sobre uma parceria →</a>
       </div>
     </div>
   </section>
@@ -1441,7 +342,7 @@
   <section class="secao" id="contato">
     <div class="conteudo contato">
       <div class="contato-card">
-        <h2 class="titulo-secao" style="margin-bottom:.6rem;">contato</h2>
+        <p class="section-kicker">05 / Entre em contato</p><h2 class="titulo-secao" style="margin-bottom:.6rem;">O que podemos resolver juntos?</h2>
         <p class="subtitulo-secao" style="margin-bottom:1rem;">
           Escreva contando o que você precisa resolver. Respondemos com o que dá para fazer e o que não dá.
         </p>
@@ -1449,8 +350,8 @@
         <a class="email-box" href="mailto:asacivica@gmail.com">asacivica@gmail.com</a>
 
         <div class="acoes-contato">
-          <a class="botao-principal" href="mailto:asacivica@gmail.com">ENVIAR E-MAIL</a>
-          <a class="botao-secundario" href="#inicio" style="color:var(--texto-escuro); background:#f3f4f6; border-color:#e5e7eb;">VOLTAR AO TOPO</a>
+          <a class="botao-principal" href="mailto:asacivica@gmail.com">Enviar e-mail →</a>
+          <a class="botao-secundario" href="#inicio" style="color:var(--texto-escuro); background:#f3f4f6; border-color:#e5e7eb;">Voltar ao topo</a>
         </div>
       </div>
 
@@ -1468,11 +369,12 @@
     </div>
   </section>
 
+  </main>
   <footer class="rodape">
     <div class="conteudo rodape__grade">
       <div>
         <div class="marca" style="margin-bottom:.8rem;">
-          <span class="marca__simbolo">AC</span>
+          <span class="marca__simbolo"><img src="./Imagens/ASA%20C%C3%8DVICA.png" alt="" width="46" height="46"></span>
           <span class="marca__nome">
             <strong>ASA CÍVICA</strong>
             <span>Tecnologia social</span>
@@ -1501,6 +403,7 @@
         </ul>
       </div>
     </div>
+    <div class="conteudo footer-end"><span>© Asa Cívica · Porto Velho, Rondônia</span><a href="#inicio">Voltar ao início ↑</a></div>
   </footer>
 
   <div class="modal-rede" id="modal-rede" aria-hidden="true">
@@ -1524,7 +427,7 @@
   <div class="modal-rede__avatar">NW</div>
   <strong>Nataniel Wilson De Oliveira Andrade</strong>
   <span class="modal-rede__cargo">Fundador e CEO</span>
-  <p>Fundador da ASA CÍVICA e responsável pela criação dos projetos e aplicações da startup. Graduando em Sistemas para Internet e técnico em Informática, possui experiência em robótica, projetos científicos e inovação educacional, com participação em competições como a OBR, apresentações de trabalhos na 4ª Semana Nacional de Educação Profissional e Tecnológica representando o IFRO Campus Porto Velho Zona Norte, além de integrar projeto com publicação no CONAPE sobre robôs móveis com visão computacional.Sua trajetória também inclui vivência na sala AEE da Escola Barão dos Solimões como aluno com altas habilidades, ampliando sua sensibilidade para temas de inclusão, desenvolvimento humano e impacto social.</p>
+  <p>Fundador da ASA CÍVICA e responsável pela criação dos projetos e aplicações da startup. Graduando em Sistemas para Internet e técnico em Informática, possui experiência em robótica, projetos científicos e inovação educacional, com participação em competições como a OBR, apresentações de trabalhos na 4ª Semana Nacional de Educação Profissional e Tecnológica representando o IFRO Campus Porto Velho Zona Norte, além de integrar projeto com publicação no CONAPE sobre robôs móveis com visão computacional. Sua trajetória também inclui vivência na sala AEE da Escola Barão dos Solimões como aluno com altas habilidades, ampliando sua sensibilidade para temas de inclusão, desenvolvimento humano e impacto social.</p>
 
   <div class="modal-rede__links">
     <a href="mailto:natanielwilsonwork@gmail.com">E-mail</a>
@@ -1555,8 +458,8 @@
 
   <div class="modal-rede__links">
     <a href="mailto:ravenparintintin@gmail.com">E-mail</a>
-    <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    
+    
   </div>
 </article>
             
@@ -1593,90 +496,6 @@
     </div>
   </div>
 
-  <script>
-    (function () {
-      const botao = document.getElementById("abrir-menu");
-      const nav = document.querySelector(".menu-navegacao");
-      const video = document.getElementById("intro-video");
-
-      const modal = document.getElementById("modal-rede");
-      const abrir1 = document.getElementById("abrir-modal-rede");
-      const fechar = document.getElementById("fechar-modal-rede");
-
-      function alternar() {
-        if (!nav) return;
-        nav.style.display = nav.style.display === "flex" ? "none" : "flex";
-      }
-
-      function ajustar() {
-        if (!nav) return;
-        if (window.innerWidth > 900) {
-          nav.style.display = "flex";
-        } else {
-          nav.style.display = "none";
-        }
-      }
-
-      async function iniciarVideo() {
-        if (!video) return;
-        video.muted = true;
-        video.defaultMuted = true;
-        video.playsInline = true;
-        video.setAttribute("muted", "");
-        video.setAttribute("autoplay", "");
-        video.setAttribute("playsinline", "");
-        video.setAttribute("webkit-playsinline", "");
-
-        try {
-          await video.play();
-        } catch (e) {
-          console.log("Autoplay bloqueado inicialmente, tentando após carregamento.");
-        }
-      }
-
-      function abrirModal(event) {
-        if (event) event.preventDefault();
-        if (!modal) return;
-        modal.classList.add("ativo");
-        modal.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
-      }
-
-      function fecharModal() {
-        if (!modal) return;
-        modal.classList.remove("ativo");
-        modal.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
-      }
-
-      if (botao) botao.addEventListener("click", alternar);
-      window.addEventListener("resize", ajustar);
-      window.addEventListener("load", iniciarVideo);
-
-      if (video) {
-        video.addEventListener("canplay", iniciarVideo);
-        video.addEventListener("loadeddata", iniciarVideo);
-      }
-
-      if (abrir1) abrir1.addEventListener("click", abrirModal);
-      if (fechar) fechar.addEventListener("click", fecharModal);
-
-      if (modal) {
-        modal.addEventListener("click", function (event) {
-          if (event.target === modal) {
-            fecharModal();
-          }
-        });
-      }
-
-      document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-          fecharModal();
-        }
-      });
-
-      ajustar();
-    })();
-  </script>
+  <script src="./site.js" defer></script>
 </body>
 </html>
