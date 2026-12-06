@@ -19,7 +19,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p _site
-          cp index.html noticias.html robots.txt sitemap.xml site.js humano.css startup.css estilo.css _site/
+          cp *.html robots.txt sitemap.xml site.js humano.css startup.css estilo.css _site/
           cp -r Imagens videos _site/
           touch _site/.nojekyll
       - name: Upload artifact

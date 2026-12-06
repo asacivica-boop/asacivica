@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://asacivica.com.br/</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://asacivica.com.br/noticias.html</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://asacivica.com.br/</loc></url>
+  <url><loc>https://asacivica.com.br/projetos.html</loc></url>
+  <url><loc>https://asacivica.com.br/sobre.html</loc></url>
+  <url><loc>https://asacivica.com.br/equipe.html</loc></url>
+  <url><loc>https://asacivica.com.br/servicos.html</loc></url>
+  <url><loc>https://asacivica.com.br/contato.html</loc></url>
+  <url><loc>https://asacivica.com.br/mapedu.html</loc></url>
+  <url><loc>https://asacivica.com.br/mapedu-dados.html</loc></url>
+  <url><loc>https://asacivica.com.br/ambiente-kt-digital.html</loc></url>
+  <url><loc>https://asacivica.com.br/noticias.html</loc></url>
 </urlset>
