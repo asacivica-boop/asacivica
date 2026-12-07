@@ -96,3 +96,8 @@ html[data-theme="dark"] .institutional-sheet header img{background:#f8f6f0;borde
 @media(min-width:1121px) and (max-width:1500px){html[data-font="large"] .barra-cabecalho,html[data-font="xlarge"] .barra-cabecalho{flex-wrap:wrap;gap:.5rem .8rem}html[data-font="large"] .app-navigation,html[data-font="xlarge"] .app-navigation{order:3;flex:1 1 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem;padding:.5rem 0}html[data-font="large"] .app-tab,html[data-font="xlarge"] .app-tab{flex-direction:row;justify-content:flex-start;text-align:left}html[data-js="true"][data-font="large"] .menu-toggle,html[data-js="true"][data-font="xlarge"] .menu-toggle{display:flex}html[data-js="true"][data-font="large"]:not([data-nav="open"]) .app-navigation,html[data-js="true"][data-font="xlarge"]:not([data-nav="open"]) .app-navigation{display:none}}
 @media(max-width:400px){html[data-font="xlarge"] .marca-copy small{display:none}html[data-font="xlarge"] .showcase-secondary{grid-template-columns:1fr}html[data-font="xlarge"] .header-actions{gap:.25rem}html[data-font="xlarge"] .settings-open,html[data-font="xlarge"] .menu-toggle{min-width:2.3rem;min-height:2.3rem}}
 @media print{html[data-theme="dark"] .institutional-sheet header img{background:none;padding:0}}
+
+/* Páginas do MapEdu+ sem capturas da interface */
+.showcase-project-brand{display:flex;align-items:center;gap:.65rem;min-width:0}
+.showcase-project-brand img{width:2.75rem;height:2.75rem;flex:none;object-fit:contain;border-radius:.55rem}
+.project-page .case-without-capture{grid-template-columns:minmax(0,1fr)}
